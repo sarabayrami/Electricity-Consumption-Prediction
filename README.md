@@ -76,7 +76,7 @@ Ridge Regression achieved the highest R² score of approximately **0.9561**, ind
 - Feature Engineering
 - Regression Modeling
 - Model Comparison and Evaluation
-  ##Author: Sara Bayrami**
+  Author: Sara Bayrami**
 ---
 
 *This project was developed as part of my Machine Learning and Data Science learning journey.*
